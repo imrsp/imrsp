@@ -3,7 +3,11 @@
 
 <p align="center">
   <a href="https://github.com/rslivetech">
-    <img width="50%" alt="RS Live Technologies" src="./rs-livetech-hardware-chassis-3600x1200.jpg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./rs-livetech-hardware-chassis-3600x1200.jpg">
+      <source media="(prefers-color-scheme: light)" srcset="./rs-livetech-hardware-paper-3600x1200.jpg">
+      <img width="50%" alt="RS Live Technologies" src="./rs-livetech-hardware-paper-3600x1200.jpg">
+    </picture>
   </a>
 </p>
 <p align="center">See my work at&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./organization-dark.svg"><img src="./organization-light.svg" width="16" height="16" align="absmiddle" alt=""></picture> <a href="https://github.com/rslivetech">RSlivetech</a>.</p>
