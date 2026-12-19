@@ -9,7 +9,7 @@
 </p>
 <p align="center">See my work at&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./organization-dark.svg"><img src="./organization-light.svg" width="16" height="16" align="absmiddle" alt=""></picture> <a href="https://github.com/rslivetech">RSlivetech</a>.</p>
 
-<br>
+---
 
 <p align="center"><i>“Hesitation is defeat.”</i></p>
 <p align="center"><i>- Isshin Ashina -</i></p>
