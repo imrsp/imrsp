@@ -6,7 +6,7 @@
     <img width="50%" alt="RS Live Technologies" src="./rs-livetech-hardware-chassis-3600x1200.jpg">
   </a>
 </p>
-<p align="center">See my work at <a href="https://github.com/rslivetech"><picture><source media="(prefers-color-scheme: dark)" srcset="./organization-dark.svg"><img src="./organization-light.svg" width="16" height="16" align="absmiddle" alt=""></picture> RSlivetech</a>.</p>
+<p align="center">See my work at&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./organization-dark.svg"><img src="./organization-light.svg" width="16" height="16" align="absmiddle" alt=""></picture> <a href="https://github.com/rslivetech">RSlivetech</a>.</p>
 
 <details>
 <summary>more</summary>
